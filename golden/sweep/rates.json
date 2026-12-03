@@ -1,0 +1,41 @@
+{
+  "dim_divisor": 139,
+  "parcel": {
+    "max_weight_lb": 150,
+    "max_length_in": 108,
+    "max_length_plus_girth_in": 165,
+    "zones": {
+      "2": {"base": 9.00, "per_lb": 0.50},
+      "3": {"base": 10.00, "per_lb": 0.56},
+      "4": {"base": 11.00, "per_lb": 0.62},
+      "5": {"base": 12.00, "per_lb": 0.68},
+      "6": {"base": 13.00, "per_lb": 0.74},
+      "7": {"base": 14.00, "per_lb": 0.80},
+      "8": {"base": 15.00, "per_lb": 0.86}
+    },
+    "surcharges": {"residential": 4.50, "additional_handling": 18.00, "large_package": 95.00, "fuel_pct": 14.0},
+    "large_package_min_billable_lb": 90,
+    "discount_pct": 0
+  },
+  "ltl": {
+    "min_weight_lb": 100,
+    "min_charge": 60.00,
+    "zone_cwt": {"2": 16.0, "3": 20.0, "4": 24.0, "5": 28.0, "6": 32.0, "7": 36.0, "8": 40.0},
+    "class_factor": {
+      "50": 0.60, "55": 0.65, "60": 0.70, "65": 0.75, "70": 0.80, "85": 0.90, "100": 1.00,
+      "125": 1.20, "175": 1.50, "250": 1.90, "300": 2.30, "400": 2.80
+    },
+    "density_classes": [
+      {"min_pcf": 50, "class": "50"}, {"min_pcf": 35, "class": "55"}, {"min_pcf": 30, "class": "60"},
+      {"min_pcf": 22.5, "class": "65"}, {"min_pcf": 15, "class": "70"}, {"min_pcf": 12, "class": "85"},
+      {"min_pcf": 9, "class": "100"}, {"min_pcf": 6, "class": "125"}, {"min_pcf": 4, "class": "175"},
+      {"min_pcf": 2, "class": "250"}, {"min_pcf": 1, "class": "300"}, {"min_pcf": 0, "class": "400"}
+    ],
+    "weight_breaks": [
+      {"min_lb": 0, "factor": 1.00}, {"min_lb": 500, "factor": 0.85},
+      {"min_lb": 1000, "factor": 0.72}, {"min_lb": 2000, "factor": 0.60}
+    ],
+    "accessorials": {"liftgate": 65.00, "residential": 85.00, "fuel_pct": 22.0},
+    "discount_pct": 50
+  }
+}

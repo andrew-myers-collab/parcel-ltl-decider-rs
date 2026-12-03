@@ -1,0 +1,5 @@
+[
+  {"name": "tie-small-box", "pieces": [{"qty": 1, "l": 20, "w": 14, "h": 10, "weight": 12}], "zone": "4", "residential": false, "liftgate": false},
+  {"name": "light-box-ltl-cheaper", "pieces": [{"qty": 1, "l": 30, "w": 30, "h": 30, "weight": 20}], "zone": "4", "residential": false, "liftgate": false},
+  {"name": "heavy-box-residential", "pieces": [{"qty": 1, "l": 18, "w": 14, "h": 12, "weight": 60}], "zone": "3", "residential": true, "liftgate": false}
+]

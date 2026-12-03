@@ -1,0 +1,20 @@
+[
+  {"name": "handling-by-length", "pieces": [{"qty": 1, "l": 49, "w": 10, "h": 10, "weight": 5}], "zone": "4", "residential": false, "liftgate": false},
+  {"name": "handling-by-second-side", "pieces": [{"qty": 1, "l": 40, "w": 31, "h": 8, "weight": 5}], "zone": "4", "residential": false, "liftgate": false},
+  {"name": "handling-by-weight", "pieces": [{"qty": 1, "l": 10, "w": 10, "h": 10, "weight": 60}], "zone": "4", "residential": false, "liftgate": false},
+  {"name": "large-package", "pieces": [{"qty": 1, "l": 100, "w": 10, "h": 10, "weight": 20}], "zone": "4", "residential": false, "liftgate": false},
+  {"name": "over-weight-box", "pieces": [{"qty": 1, "l": 20, "w": 20, "h": 20, "weight": 151}], "zone": "4", "residential": false, "liftgate": false},
+  {"name": "over-length-box", "pieces": [{"qty": 1, "l": 109, "w": 5, "h": 5, "weight": 10}], "zone": "4", "residential": false, "liftgate": false},
+  {"name": "over-girth-box", "pieces": [{"qty": 1, "l": 100, "w": 30, "h": 30, "weight": 10}], "zone": "4", "residential": false, "liftgate": false},
+  {"name": "three-boxes-residential", "pieces": [{"qty": 3, "l": 20, "w": 14, "h": 10, "weight": 12}], "zone": "7", "residential": true, "liftgate": false},
+  {"name": "fractional-dims", "pieces": [{"qty": 1, "l": 12.2, "w": 8, "h": 6, "weight": 3.2}], "zone": "2", "residential": false, "liftgate": false},
+  {"name": "weight-break-check", "pieces": [{"qty": 1, "l": 72, "w": 60, "h": 76, "weight": 1900}], "zone": "4", "residential": false, "liftgate": false},
+  {"name": "ltl-min-charge", "pieces": [{"qty": 1, "l": 48, "w": 40, "h": 48, "weight": 100}], "zone": "4", "residential": false, "liftgate": false},
+  {"name": "pallets-accessorials", "pieces": [{"qty": 2, "l": 48, "w": 40, "h": 48, "weight": 500}], "zone": "4", "residential": true, "liftgate": true},
+  {"name": "pallets-500lb-break", "pieces": [{"qty": 2, "l": 48, "w": 40, "h": 48, "weight": 250}], "zone": "8", "residential": false, "liftgate": false},
+  {"name": "mixed-pieces", "pieces": [{"qty": 2, "l": 24, "w": 18, "h": 18, "weight": 45.5}, {"qty": 1, "l": 30, "w": 20, "h": 15, "weight": 70}], "zone": 6, "residential": false, "liftgate": true},
+  {"name": "bad-qty-fraction", "pieces": [{"qty": 1.5, "l": 10, "w": 10, "h": 10, "weight": 5}], "zone": "4"},
+  {"name": "bad-qty-zero-and-text", "pieces": [{"qty": 0, "l": 10, "w": "x", "h": 10}], "zone": "4"},
+  {"name": "bad-zone", "pieces": [{"qty": 1, "l": 10, "w": 10, "h": 10, "weight": 5}], "zone": "9"},
+  {"name": "missing-zone-empty-pieces", "pieces": []}
+]

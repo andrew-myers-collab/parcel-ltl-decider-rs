@@ -1,0 +1,8 @@
+[
+  {"name": "small-light-box", "pieces": [{"qty": 1, "l": 20, "w": 14, "h": 10, "weight": 12}], "zone": "4", "residential": false, "liftgate": false},
+  {"name": "light-bulky-box", "pieces": [{"qty": 1, "l": 36, "w": 24, "h": 24, "weight": 15}], "zone": "5", "residential": false, "liftgate": false},
+  {"name": "heavy-60lb-box", "pieces": [{"qty": 1, "l": 18, "w": 14, "h": 12, "weight": 60}], "zone": "3", "residential": false, "liftgate": false},
+  {"name": "oversize-110in", "pieces": [{"qty": 1, "l": 110, "w": 10, "h": 10, "weight": 40}], "zone": "6", "residential": false, "liftgate": false},
+  {"name": "two-pallet-ltl", "pieces": [{"qty": 2, "l": 48, "w": 40, "h": 48, "weight": 500}], "zone": "4", "residential": false, "liftgate": false},
+  {"name": "five-box-near-crossover", "pieces": [{"qty": 5, "l": 12, "w": 12, "h": 10, "weight": 80}], "zone": "2", "residential": true, "liftgate": true}
+]

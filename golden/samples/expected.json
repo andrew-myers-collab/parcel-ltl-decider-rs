@@ -1,0 +1,307 @@
+[
+  {
+    "name": "small-light-box",
+    "mode": "parcel",
+    "parcel": {
+      "eligible": true,
+      "reasons": [],
+      "cents": 2738,
+      "lines": [
+        {
+          "code": "BASE_RATE",
+          "label": "Zone rate on billable weight",
+          "cents": 2402
+        },
+        {
+          "code": "FUEL",
+          "label": "Fuel surcharge",
+          "cents": 336
+        }
+      ]
+    },
+    "ltl": {
+      "eligible": false,
+      "reasons": [
+        "LTL_MIN_WEIGHT: total weight 12 lb is under the 100 lb minimum"
+      ],
+      "cents": 7320,
+      "lines": [
+        {
+          "code": "MIN_CHARGE",
+          "label": "Minimum charge applies",
+          "cents": 6000
+        },
+        {
+          "code": "FUEL",
+          "label": "Fuel surcharge",
+          "cents": 1320
+        }
+      ],
+      "density": 7.405714285714286,
+      "freightClass": "125"
+    },
+    "savingsCents": 0,
+    "reason": "Only parcel is eligible. LTL_MIN_WEIGHT: total weight 12 lb is under the 100 lb minimum"
+  },
+  {
+    "name": "light-bulky-box",
+    "mode": "parcel",
+    "parcel": {
+      "eligible": true,
+      "reasons": [],
+      "cents": 23826,
+      "lines": [
+        {
+          "code": "BASE_RATE",
+          "label": "Zone rate on billable weight",
+          "cents": 11400
+        },
+        {
+          "code": "LARGE_PACKAGE",
+          "label": "Large package",
+          "cents": 9500
+        },
+        {
+          "code": "FUEL",
+          "label": "Fuel surcharge",
+          "cents": 2926
+        }
+      ]
+    },
+    "ltl": {
+      "eligible": false,
+      "reasons": [
+        "LTL_MIN_WEIGHT: total weight 15 lb is under the 100 lb minimum"
+      ],
+      "cents": 7320,
+      "lines": [
+        {
+          "code": "MIN_CHARGE",
+          "label": "Minimum charge applies",
+          "cents": 6000
+        },
+        {
+          "code": "FUEL",
+          "label": "Fuel surcharge",
+          "cents": 1320
+        }
+      ],
+      "density": 1.25,
+      "freightClass": "300"
+    },
+    "savingsCents": 0,
+    "reason": "Only parcel is eligible. LTL_MIN_WEIGHT: total weight 15 lb is under the 100 lb minimum"
+  },
+  {
+    "name": "heavy-60lb-box",
+    "mode": "parcel",
+    "parcel": {
+      "eligible": true,
+      "reasons": [],
+      "cents": 7022,
+      "lines": [
+        {
+          "code": "BASE_RATE",
+          "label": "Zone rate on billable weight",
+          "cents": 4360
+        },
+        {
+          "code": "ADDITIONAL_HANDLING",
+          "label": "Additional handling",
+          "cents": 1800
+        },
+        {
+          "code": "FUEL",
+          "label": "Fuel surcharge",
+          "cents": 862
+        }
+      ]
+    },
+    "ltl": {
+      "eligible": false,
+      "reasons": [
+        "LTL_MIN_WEIGHT: total weight 60 lb is under the 100 lb minimum"
+      ],
+      "cents": 7320,
+      "lines": [
+        {
+          "code": "MIN_CHARGE",
+          "label": "Minimum charge applies",
+          "cents": 6000
+        },
+        {
+          "code": "FUEL",
+          "label": "Fuel surcharge",
+          "cents": 1320
+        }
+      ],
+      "density": 34.285714285714285,
+      "freightClass": "60"
+    },
+    "savingsCents": 0,
+    "reason": "Only parcel is eligible. LTL_MIN_WEIGHT: total weight 60 lb is under the 100 lb minimum"
+  },
+  {
+    "name": "oversize-110in",
+    "mode": "none",
+    "parcel": {
+      "eligible": false,
+      "reasons": [
+        "PARCEL_LENGTH: longest side 110 in is over the 108 in limit"
+      ],
+      "cents": 19904,
+      "lines": [
+        {
+          "code": "BASE_RATE",
+          "label": "Zone rate on billable weight",
+          "cents": 7960
+        },
+        {
+          "code": "LARGE_PACKAGE",
+          "label": "Large package",
+          "cents": 9500
+        },
+        {
+          "code": "FUEL",
+          "label": "Fuel surcharge",
+          "cents": 2444
+        }
+      ]
+    },
+    "ltl": {
+      "eligible": false,
+      "reasons": [
+        "LTL_MIN_WEIGHT: total weight 40 lb is under the 100 lb minimum"
+      ],
+      "cents": 7320,
+      "lines": [
+        {
+          "code": "MIN_CHARGE",
+          "label": "Minimum charge applies",
+          "cents": 6000
+        },
+        {
+          "code": "FUEL",
+          "label": "Fuel surcharge",
+          "cents": 1320
+        }
+      ],
+      "density": 6.283636363636364,
+      "freightClass": "125"
+    },
+    "savingsCents": 0,
+    "reason": "No mode is eligible. PARCEL_LENGTH: longest side 110 in is over the 108 in limit; LTL_MIN_WEIGHT: total weight 40 lb is under the 100 lb minimum"
+  },
+  {
+    "name": "two-pallet-ltl",
+    "mode": "ltl",
+    "parcel": {
+      "eligible": false,
+      "reasons": [
+        "PARCEL_WEIGHT: box weight 500 lb is over the 150 lb limit",
+        "PARCEL_GIRTH: length plus girth 224 in is over the 165 in limit"
+      ],
+      "cents": 118032,
+      "lines": [
+        {
+          "code": "BASE_RATE",
+          "label": "Zone rate on billable weight",
+          "cents": 84536
+        },
+        {
+          "code": "LARGE_PACKAGE",
+          "label": "Large package",
+          "cents": 19000
+        },
+        {
+          "code": "FUEL",
+          "label": "Fuel surcharge",
+          "cents": 14496
+        }
+      ]
+    },
+    "ltl": {
+      "eligible": true,
+      "reasons": [],
+      "cents": 10541,
+      "lines": [
+        {
+          "code": "LINEHAUL",
+          "label": "Linehaul, class 100, break factor 0.72",
+          "cents": 8640
+        },
+        {
+          "code": "FUEL",
+          "label": "Fuel surcharge",
+          "cents": 1901
+        }
+      ],
+      "density": 9.375,
+      "freightClass": "100"
+    },
+    "savingsCents": 0,
+    "reason": "Only LTL is eligible. PARCEL_WEIGHT: box weight 500 lb is over the 150 lb limit; PARCEL_GIRTH: length plus girth 224 in is over the 165 in limit"
+  },
+  {
+    "name": "five-box-near-crossover",
+    "mode": "ltl",
+    "parcel": {
+      "eligible": true,
+      "reasons": [],
+      "cents": 40755,
+      "lines": [
+        {
+          "code": "BASE_RATE",
+          "label": "Zone rate on billable weight",
+          "cents": 24500
+        },
+        {
+          "code": "RESIDENTIAL",
+          "label": "Residential surcharge",
+          "cents": 2250
+        },
+        {
+          "code": "ADDITIONAL_HANDLING",
+          "label": "Additional handling",
+          "cents": 9000
+        },
+        {
+          "code": "FUEL",
+          "label": "Fuel surcharge",
+          "cents": 5005
+        }
+      ]
+    },
+    "ltl": {
+      "eligible": true,
+      "reasons": [],
+      "cents": 25620,
+      "lines": [
+        {
+          "code": "MIN_CHARGE",
+          "label": "Minimum charge applies",
+          "cents": 6000
+        },
+        {
+          "code": "LIFTGATE",
+          "label": "Liftgate",
+          "cents": 6500
+        },
+        {
+          "code": "RESIDENTIAL",
+          "label": "Residential delivery",
+          "cents": 8500
+        },
+        {
+          "code": "FUEL",
+          "label": "Fuel surcharge",
+          "cents": 4620
+        }
+      ],
+      "density": 96,
+      "freightClass": "50"
+    },
+    "savingsCents": 15135,
+    "reason": "LTL is cheaper by $151.35"
+  }
+]

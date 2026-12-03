@@ -1,0 +1,7 @@
+small-light-box          parcel $27.38  ltl n/a (LTL_MIN_WEIGHT)  -> PARCEL
+light-bulky-box          parcel $238.26  ltl n/a (LTL_MIN_WEIGHT)  -> PARCEL
+heavy-60lb-box           parcel $70.22  ltl n/a (LTL_MIN_WEIGHT)  -> PARCEL
+oversize-110in           parcel n/a (PARCEL_LENGTH)  ltl n/a (LTL_MIN_WEIGHT)  -> NONE
+two-pallet-ltl           parcel n/a (PARCEL_WEIGHT,PARCEL_GIRTH)  ltl $105.41  -> LTL
+five-box-near-crossover  parcel $407.55  ltl $256.20  -> LTL
+Crossover at 251 lb: LTL $256.20 cheaper than parcel $324.90

@@ -1,0 +1,10 @@
+[package]
+name = "parcel-ltl-decider-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Parcel versus LTL mode decision from editable synthetic rate tables (Rust port of parcel-ltl-decider)"
+license = "MIT"
+publish = false
+
+# No dependencies: the JSON reader and writer are in src/json.rs.
+[dependencies]

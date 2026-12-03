@@ -1,0 +1,6 @@
+[
+  {"name": "five-box-near-crossover", "from": 100, "to": 500, "step": 1},
+  {"name": "five-box-near-crossover", "from": 100, "to": 400, "step": 7},
+  {"name": "small-light-box", "from": 10, "to": 90, "step": 10},
+  {"name": "light-bulky-box", "from": 0.5, "to": 3, "step": 0.25}
+]

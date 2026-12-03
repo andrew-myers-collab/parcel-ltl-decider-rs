@@ -1,0 +1,133 @@
+[
+  {
+    "name": "tie-small-box",
+    "mode": "parcel",
+    "parcel": {
+      "eligible": true,
+      "reasons": [],
+      "cents": 2738,
+      "lines": [
+        {
+          "code": "BASE_RATE",
+          "label": "Zone rate on billable weight",
+          "cents": 2402
+        },
+        {
+          "code": "FUEL",
+          "label": "Fuel surcharge",
+          "cents": 336
+        }
+      ]
+    },
+    "ltl": {
+      "eligible": true,
+      "reasons": [],
+      "cents": 2738,
+      "lines": [
+        {
+          "code": "MIN_CHARGE",
+          "label": "Minimum charge applies",
+          "cents": 2738
+        }
+      ],
+      "density": 7.405714285714286,
+      "freightClass": "125"
+    },
+    "savingsCents": 0,
+    "reason": "Tie: parcel chosen"
+  },
+  {
+    "name": "light-box-ltl-cheaper",
+    "mode": "ltl",
+    "parcel": {
+      "eligible": true,
+      "reasons": [],
+      "cents": 25867,
+      "lines": [
+        {
+          "code": "BASE_RATE",
+          "label": "Zone rate on billable weight",
+          "cents": 13190
+        },
+        {
+          "code": "LARGE_PACKAGE",
+          "label": "Large package",
+          "cents": 9500
+        },
+        {
+          "code": "FUEL",
+          "label": "Fuel surcharge",
+          "cents": 3177
+        }
+      ]
+    },
+    "ltl": {
+      "eligible": true,
+      "reasons": [],
+      "cents": 2738,
+      "lines": [
+        {
+          "code": "MIN_CHARGE",
+          "label": "Minimum charge applies",
+          "cents": 2738
+        }
+      ],
+      "density": 1.28,
+      "freightClass": "300"
+    },
+    "savingsCents": 23129,
+    "reason": "LTL is cheaper by $231.29"
+  },
+  {
+    "name": "heavy-box-residential",
+    "mode": "parcel",
+    "parcel": {
+      "eligible": true,
+      "reasons": [],
+      "cents": 7535,
+      "lines": [
+        {
+          "code": "BASE_RATE",
+          "label": "Zone rate on billable weight",
+          "cents": 4360
+        },
+        {
+          "code": "RESIDENTIAL",
+          "label": "Residential surcharge",
+          "cents": 450
+        },
+        {
+          "code": "ADDITIONAL_HANDLING",
+          "label": "Additional handling",
+          "cents": 1800
+        },
+        {
+          "code": "FUEL",
+          "label": "Fuel surcharge",
+          "cents": 925
+        }
+      ]
+    },
+    "ltl": {
+      "eligible": true,
+      "reasons": [],
+      "cents": 11238,
+      "lines": [
+        {
+          "code": "MIN_CHARGE",
+          "label": "Minimum charge applies",
+          "cents": 2738
+        },
+        {
+          "code": "RESIDENTIAL",
+          "label": "Residential delivery",
+          "cents": 8500
+        }
+      ],
+      "density": 34.285714285714285,
+      "freightClass": "60"
+    },
+    "savingsCents": 3703,
+    "reason": "Parcel is cheaper by $37.03"
+  }
+]

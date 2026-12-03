@@ -1,0 +1,6 @@
+[
+  {"name": "small-box-divisor-166", "pieces": [{"qty": 1, "l": 20, "w": 14, "h": 10, "weight": 12}], "zone": "4", "residential": false, "liftgate": false},
+  {"name": "bulky-box-residential", "pieces": [{"qty": 2, "l": 36, "w": 24, "h": 24, "weight": 15}], "zone": "5", "residential": true, "liftgate": false},
+  {"name": "under-new-ltl-minimum", "pieces": [{"qty": 1, "l": 48, "w": 40, "h": 40, "weight": 140}], "zone": "3", "residential": false, "liftgate": true},
+  {"name": "four-pallets", "pieces": [{"qty": 4, "l": 48, "w": 40, "h": 50, "weight": 610}], "zone": "8", "residential": false, "liftgate": true}
+]

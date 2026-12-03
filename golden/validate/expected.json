@@ -1,0 +1,14 @@
+[
+  "dim_divisor must be above 0",
+  "Missing parcel.zones",
+  "parcel.surcharges.fuel_pct is not a finite number",
+  "parcel.discount_pct must be 0 to 100",
+  "ltl.zone_cwt.5 is not a finite number",
+  "Missing ltl.accessorials.liftgate",
+  "ltl.discount_pct must be 0 to 100",
+  "ltl.density_classes[0].class 999 is not in class_factor",
+  "ltl.density_classes[3].min_pcf is not a finite number",
+  "Missing ltl.density_classes[3].class",
+  "ltl.weight_breaks must start at min_lb 0",
+  "ltl.weight_breaks must be ascending by min_lb"
+]

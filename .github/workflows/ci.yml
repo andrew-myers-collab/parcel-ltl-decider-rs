@@ -1,0 +1,50 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      # GitHub-hosted runners ship with rustup; make sure stable is current.
+      - name: Set up Rust
+        run: rustup update stable && rustup default stable
+      - name: Build
+        run: cargo build --verbose
+      - name: Test
+        run: cargo test --verbose
+      - name: Run demo
+        run: cargo run --quiet -- demo
+      # Linux only: write sample outputs (synthetic data) and upload them as the "samples" artifact.
+      - name: Write sample outputs
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          mkdir -p ci-out
+          cargo run --quiet -- demo > ci-out/demo-output.txt
+          cargo run --quiet -- decide > ci-out/decide.json
+          cargo run --quiet -- sweep --name five-box-near-crossover --from 100 --to 500 --step 25 > ci-out/sweep.json
+          # The golden bad rates fail the check on purpose, so exit code 1 is expected.
+          set +e
+          cargo run --quiet -- validate --rates golden/validate/rates.json > ci-out/validate.json
+          code=$?
+          set -e
+          cat ci-out/validate.json
+          test "$code" -eq 1
+      - name: Upload sample outputs
+        if: runner.os == 'Linux'
+        uses: actions/upload-artifact@v4
+        with:
+          name: samples
+          path: ci-out/
