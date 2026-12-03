@@ -1,5 +1,7 @@
 # parcel-ltl-decider-rs
 
+[![ci](https://github.com/andrew-myers-collab/parcel-ltl-decider-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/parcel-ltl-decider-rs/actions/workflows/ci.yml)
+
 A shipper must choose between sending a shipment as parcel boxes or as LTL (less-than-truckload) freight, and dimensional weight changes the answer. This command-line tool computes billable weight, parcel cost, and LTL cost from editable rate tables, picks the cheaper eligible mode, and finds the weight at which the choice flips. It is a Rust port of the JavaScript project `parcel-ltl-decider`, with the same rules, rule codes, and cent rounding. Rust stable, edition 2021, no dependencies.
 
 All rates and all sample data are synthetic. The rates are not any carrier's rates. The freight classes are a simplified teaching table, not NMFC.
